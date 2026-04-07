@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1209;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(255, 220, 100, 0.03) 2px,
+      rgba(255, 220, 100, 0.03) 4px
+    );
+}
+
+h1 {
+  font-family: 'Special Elite', 'Courier New', monospace;
+  font-size: 4rem;
+  color: #e8c97a;
+  text-shadow:
+    0 0 10px rgba(232, 201, 122, 0.6),
+    0 0 30px rgba(232, 201, 122, 0.3),
+    3px 3px 0px #5c3d00;
+  letter-spacing: 0.1em;
+  border: 2px solid #5c3d00;
+  padding: 1.5rem 3rem;
+  position: relative;
+}
+
+h1::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(232, 201, 122, 0.2);
+  pointer-events: none;
+}
